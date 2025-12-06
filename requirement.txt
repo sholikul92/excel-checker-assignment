@@ -1,0 +1,6 @@
+fastapi
+uvicorn[standard]
+openpyxl
+python-dotenv
+google-genai
+# gunicorn (tetap dibutuhkan jika deployment menggunakan Gunicorn)
